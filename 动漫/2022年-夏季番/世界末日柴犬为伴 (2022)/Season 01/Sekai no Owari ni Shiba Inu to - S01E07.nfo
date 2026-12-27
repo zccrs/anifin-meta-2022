@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<episodedetails>
+  <plot>小春向主人解释一切都在不断变化，主人假装听懂了。/ 一只自称魔鬼的猫头鹰出现。他向主人提出用条件换取她的灵魂，但主人和小春却聊着聊着跑题了。/ 主人问小春，他是否突然想起了过去的尴尬时刻。</plot>
+  <lockdata>false</lockdata>
+  <dateadded>2026-12-14 18:10:06</dateadded>
+  <title>无常 / 21克的价值 / 黄昏</title>
+  <rating>0</rating>
+  <year>2022</year>
+  <tmdbid>3882144</tmdbid>
+  <studio />
+  <art>
+    <poster>/lzcapp/document/zccrs/小龙猫放文件/媒体库/新番点播/2022年-夏季番/世界末日柴犬为伴 (2022)/Season 01/Sekai no Owari ni Shiba Inu to - S01E07-thumb.jpg</poster>
+  </art>
+  <actor>
+    <name>内田真礼</name>
+    <role>Master (voice)</role>
+    <type>Actor</type>
+    <sortorder>0</sortorder>
+    <thumb>/config/metadata/People/内/内田真礼/folder.jpg</thumb>
+  </actor>
+  <actor>
+    <name>田村睦心</name>
+    <role>Haru (voice)</role>
+    <type>Actor</type>
+    <sortorder>1</sortorder>
+    <thumb>/config/metadata/People/田/田村睦心/folder.jpg</thumb>
+  </actor>
+  <showtitle>世界末日柴犬为伴</showtitle>
+  <episode>7</episode>
+  <season>1</season>
+  <aired>2022-08-13</aired>
+  <fileinfo>
+    <streamdetails />
+  </fileinfo>
+</episodedetails>

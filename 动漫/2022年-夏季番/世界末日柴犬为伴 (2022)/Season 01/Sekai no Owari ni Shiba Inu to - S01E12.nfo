@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<episodedetails>
+  <plot>主人和小春发现罗斯威尔外星人正在制造麦田怪圈。/ 外星人邀请主人和小春到家里吃晚饭。/ 外星人坚持让主人和小春留宿，但他们担心自己的性命可能有危险。</plot>
+  <lockdata>false</lockdata>
+  <dateadded>2026-12-14 18:10:06</dateadded>
+  <title>遭遇未知 / 留宿乡下 / 留宿乡下2</title>
+  <rating>0</rating>
+  <year>2022</year>
+  <tmdbid>3886857</tmdbid>
+  <studio />
+  <art>
+    <poster>/lzcapp/document/zccrs/小龙猫放文件/媒体库/新番点播/2022年-夏季番/世界末日柴犬为伴 (2022)/Season 01/Sekai no Owari ni Shiba Inu to - S01E12-thumb.jpg</poster>
+  </art>
+  <actor>
+    <name>内田真礼</name>
+    <role>Master (voice)</role>
+    <type>Actor</type>
+    <sortorder>0</sortorder>
+    <thumb>/config/metadata/People/内/内田真礼/folder.jpg</thumb>
+  </actor>
+  <actor>
+    <name>田村睦心</name>
+    <role>Haru (voice)</role>
+    <type>Actor</type>
+    <sortorder>1</sortorder>
+    <thumb>/config/metadata/People/田/田村睦心/folder.jpg</thumb>
+  </actor>
+  <showtitle>世界末日柴犬为伴</showtitle>
+  <episode>12</episode>
+  <season>1</season>
+  <aired>2022-08-21</aired>
+  <fileinfo>
+    <streamdetails />
+  </fileinfo>
+</episodedetails>

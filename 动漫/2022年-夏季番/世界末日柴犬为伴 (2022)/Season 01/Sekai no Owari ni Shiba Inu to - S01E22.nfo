@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<episodedetails>
+  <lockdata>false</lockdata>
+  <dateadded>2026-12-14 18:10:06</dateadded>
+  <title>Loop 1 / Loop 2 / Loop 3 / Loop 4</title>
+  <rating>0</rating>
+  <year>2022</year>
+  <tmdbid>3932452</tmdbid>
+  <studio />
+  <art />
+  <actor>
+    <name>内田真礼</name>
+    <role>Master (voice)</role>
+    <type>Actor</type>
+    <sortorder>0</sortorder>
+    <thumb>/config/metadata/People/内/内田真礼/folder.jpg</thumb>
+  </actor>
+  <actor>
+    <name>田村睦心</name>
+    <role>Haru (voice)</role>
+    <type>Actor</type>
+    <sortorder>1</sortorder>
+    <thumb>/config/metadata/People/田/田村睦心/folder.jpg</thumb>
+  </actor>
+  <showtitle>世界末日柴犬为伴</showtitle>
+  <episode>22</episode>
+  <season>1</season>
+  <aired>2022-09-08</aired>
+  <fileinfo>
+    <streamdetails />
+  </fileinfo>
+  <plot>河童拔尻子玉等于会失去记忆？！快把主人的记忆还回来！</plot>
+</episodedetails>

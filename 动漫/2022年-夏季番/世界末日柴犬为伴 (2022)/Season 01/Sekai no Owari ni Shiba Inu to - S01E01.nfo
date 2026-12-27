@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<episodedetails>
+  <plot>小春把主人在这末日世界中的孤独存在比作薛定谔的猫。/ 主人怀疑自己是否真的能获得幸福。/ 两人在野外发现一只黑色柴犬，它问小春为什么还允许自己被拴着。</plot>
+  <lockdata>false</lockdata>
+  <dateadded>2026-12-14 18:10:06</dateadded>
+  <title>存在论 / 幸福论 / 野生的品格</title>
+  <rating>0</rating>
+  <year>2022</year>
+  <tmdbid>3818673</tmdbid>
+  <studio />
+  <art>
+    <poster>/lzcapp/document/zccrs/小龙猫放文件/媒体库/新番点播/2022年-夏季番/世界末日柴犬为伴 (2022)/Season 01/Sekai no Owari ni Shiba Inu to - S01E01-thumb.jpg</poster>
+  </art>
+  <actor>
+    <name>内田真礼</name>
+    <role>Master (voice)</role>
+    <type>Actor</type>
+    <sortorder>0</sortorder>
+    <thumb>/config/metadata/People/内/内田真礼/folder.jpg</thumb>
+  </actor>
+  <actor>
+    <name>田村睦心</name>
+    <role>Haru (voice)</role>
+    <type>Actor</type>
+    <sortorder>1</sortorder>
+    <thumb>/config/metadata/People/田/田村睦心/folder.jpg</thumb>
+  </actor>
+  <showtitle>世界末日柴犬为伴</showtitle>
+  <episode>1</episode>
+  <season>1</season>
+  <aired>2022-08-02</aired>
+  <fileinfo>
+    <streamdetails />
+  </fileinfo>
+</episodedetails>

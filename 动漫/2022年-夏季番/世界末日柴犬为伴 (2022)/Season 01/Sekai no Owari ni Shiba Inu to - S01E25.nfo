@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<episodedetails>
+  <lockdata>false</lockdata>
+  <dateadded>2026-12-14 18:10:06</dateadded>
+  <title>色彩 / 狗与雷 / 未解</title>
+  <rating>0</rating>
+  <year>2022</year>
+  <tmdbid>3932457</tmdbid>
+  <studio />
+  <art />
+  <actor>
+    <name>内田真礼</name>
+    <role>Master (voice)</role>
+    <type>Actor</type>
+    <sortorder>0</sortorder>
+    <thumb>/config/metadata/People/内/内田真礼/folder.jpg</thumb>
+  </actor>
+  <actor>
+    <name>田村睦心</name>
+    <role>Haru (voice)</role>
+    <type>Actor</type>
+    <sortorder>1</sortorder>
+    <thumb>/config/metadata/People/田/田村睦心/folder.jpg</thumb>
+  </actor>
+  <showtitle>世界末日柴犬为伴</showtitle>
+  <episode>25</episode>
+  <season>1</season>
+  <aired>2022-09-13</aired>
+  <fileinfo>
+    <streamdetails />
+  </fileinfo>
+  <plot>怕打雷的辉夜说着“哈鲁哥哥好可怕——”凑了过来，白雪却生气地说“离远点”。听说哈鲁先生从小就不怕打雷。</plot>
+</episodedetails>

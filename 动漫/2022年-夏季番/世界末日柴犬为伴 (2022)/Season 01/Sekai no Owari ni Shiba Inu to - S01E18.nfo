@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<episodedetails>
+  <plot>哈鲁发现主人在努力完成遗愿清单时，昏倒在一幅名画前。/ 主人和哈鲁再次找到那位不死的女孩，问她埋藏的宝藏在哪里能找到。/ 那位不死的女孩分享了她关于一件著名失落宝藏可能埋藏地点的阴谋论。</plot>
+  <lockdata>false</lockdata>
+  <dateadded>2026-12-14 18:10:06</dateadded>
+  <title>死前想做的10件事 1 / 死前想做的10件事 2 / 死前想做的10件事 3</title>
+  <rating>0</rating>
+  <year>2022</year>
+  <tmdbid>3925704</tmdbid>
+  <studio />
+  <art>
+    <poster>/lzcapp/document/zccrs/小龙猫放文件/媒体库/新番点播/2022年-夏季番/世界末日柴犬为伴 (2022)/Season 01/Sekai no Owari ni Shiba Inu to - S01E18-thumb.jpg</poster>
+  </art>
+  <actor>
+    <name>内田真礼</name>
+    <role>Master (voice)</role>
+    <type>Actor</type>
+    <sortorder>0</sortorder>
+    <thumb>/config/metadata/People/内/内田真礼/folder.jpg</thumb>
+  </actor>
+  <actor>
+    <name>田村睦心</name>
+    <role>Haru (voice)</role>
+    <type>Actor</type>
+    <sortorder>1</sortorder>
+    <thumb>/config/metadata/People/田/田村睦心/folder.jpg</thumb>
+  </actor>
+  <showtitle>世界末日柴犬为伴</showtitle>
+  <episode>18</episode>
+  <season>1</season>
+  <aired>2022-09-01</aired>
+  <fileinfo>
+    <streamdetails />
+  </fileinfo>
+</episodedetails>

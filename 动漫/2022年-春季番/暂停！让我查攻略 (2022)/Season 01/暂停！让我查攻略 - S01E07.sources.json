@@ -77,6 +77,38 @@
         "group": "NC-Raws"
       },
       "episode": 7
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "暂停！让我查攻略 第7话 您，要来点音乐吗？",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2022-06-25",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep509763",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1097000
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 509763,
+        "cid": 754568509,
+        "bvid": "BV113411u72B",
+        "season_id": 39697,
+        "title": "7",
+        "long_title": "您，要来点音乐吗？",
+        "duration_ms": 1097000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -84,6 +116,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

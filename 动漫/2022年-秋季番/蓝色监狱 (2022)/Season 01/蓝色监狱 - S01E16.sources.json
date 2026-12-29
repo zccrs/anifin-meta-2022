@@ -133,12 +133,46 @@
         "group": "NC-Raws"
       },
       "episode": 16
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "新武器【蓝色监狱】 S1-15-16",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV19G1ZzJEGj",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "布拉多小家家",
+        "play": 245,
+        "duration_ms": 2403000
+      },
+      "episode": 16,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 16,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV19G1ZzJEGj",
+        "title": "新武器【蓝色监狱】 S1-15-16",
+        "long_title": "",
+        "duration_ms": 2403000,
+        "author": "布拉多小家家",
+        "play": 245
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

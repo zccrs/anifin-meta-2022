@@ -95,6 +95,38 @@
         "group": "GM-Team"
       },
       "episode": 3
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "无限世界 第3话 核心线索：守护‘S’预案！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2022-12-02",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep693286",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1134760
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 693286,
+        "cid": 917265821,
+        "bvid": "BV1HK411X7KH",
+        "season_id": 39664,
+        "title": "3",
+        "long_title": "核心线索：守护‘S’预案！",
+        "duration_ms": 1134760
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -102,6 +134,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

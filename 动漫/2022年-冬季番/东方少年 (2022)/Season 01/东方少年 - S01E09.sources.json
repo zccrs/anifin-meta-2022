@@ -184,12 +184,45 @@
         "group": "Erai-raws"
       },
       "episode": 9
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "东方少年 第9话 武士的生存之道",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2022-03-02",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep467563",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1432000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 467563,
+        "cid": 519341526,
+        "bvid": "BV1Du411D7JB",
+        "season_id": 40116,
+        "title": "9",
+        "long_title": "武士的生存之道",
+        "duration_ms": 1432000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "nyaa"
     ],

@@ -77,6 +77,38 @@
         "group": "NC-Raws"
       },
       "episode": 9
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "暂停！让我查攻略 第9话 竞技赛开始！做好通关准备！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2022-07-09",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep509765",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1200000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 509765,
+        "cid": 767466492,
+        "bvid": "BV19S4y1n7MY",
+        "season_id": 39697,
+        "title": "9",
+        "long_title": "竞技赛开始！做好通关准备！",
+        "duration_ms": 1200000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -84,6 +116,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

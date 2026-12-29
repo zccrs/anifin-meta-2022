@@ -77,6 +77,38 @@
         "group": "NC-Raws"
       },
       "episode": 12
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "暂停！让我查攻略 第12话 最终章——拯救诺雅！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2022-07-30",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep509768",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1235000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 509768,
+        "cid": 787472818,
+        "bvid": "BV1LB4y1b7Ug",
+        "season_id": 39697,
+        "title": "12",
+        "long_title": "最终章——拯救诺雅！",
+        "duration_ms": 1235000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -84,6 +116,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

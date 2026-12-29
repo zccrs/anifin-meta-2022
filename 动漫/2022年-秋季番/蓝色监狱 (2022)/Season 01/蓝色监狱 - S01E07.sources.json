@@ -229,12 +229,46 @@
         "group": "Blue Lock"
       },
       "episode": 7
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "《蓝色监狱-第一季》第7集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1SiNVeWEw5",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "同人漫客",
+        "play": 526,
+        "duration_ms": 716000
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1SiNVeWEw5",
+        "title": "《蓝色监狱-第一季》第7集",
+        "long_title": "",
+        "duration_ms": 716000,
+        "author": "同人漫客",
+        "play": 526
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "nyaa"
     ],

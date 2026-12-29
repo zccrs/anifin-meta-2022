@@ -43,12 +43,45 @@
         "group": "GM-Team"
       },
       "episode": 10
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "无限世界 第10话 最大成功概率的计策",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2023-02-03",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep693293",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1138320
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 693293,
+        "cid": 992683076,
+        "bvid": "BV1bM411i78D",
+        "season_id": 39664,
+        "title": "10",
+        "long_title": "最大成功概率的计策",
+        "duration_ms": 1138320
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "nyaa"
     ],

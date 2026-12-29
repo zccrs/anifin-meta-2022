@@ -134,12 +134,45 @@
         "group": "NC-Raws"
       },
       "episode": 6
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "东方少年 第6话 变得更强",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2022-02-09",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep460420",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1336000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 460420,
+        "cid": 504561853,
+        "bvid": "BV1tu41197We",
+        "season_id": 40116,
+        "title": "6",
+        "long_title": "变得更强",
+        "duration_ms": 1336000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "nyaa"
     ],

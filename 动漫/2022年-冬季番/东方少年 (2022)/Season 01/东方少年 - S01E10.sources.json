@@ -235,12 +235,45 @@
         "group": "Erai-raws"
       },
       "episode": 10
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "东方少年 第10话 女神之力",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2022-03-09",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep472131",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1435000
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 472131,
+        "cid": 545341656,
+        "bvid": "BV1oT4y1S7LY",
+        "season_id": 40116,
+        "title": "10",
+        "long_title": "女神之力",
+        "duration_ms": 1435000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "nyaa"
     ],

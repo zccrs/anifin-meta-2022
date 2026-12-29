@@ -77,6 +77,38 @@
         "group": "NC-Raws"
       },
       "episode": 11
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "暂停！让我查攻略 第11话 紧急任务——救回恩雅！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2022-07-23",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep509767",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1100000
+      },
+      "episode": 11,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 11,
+        "ep_id": 509767,
+        "cid": 781964994,
+        "bvid": "BV1Cr4y17759",
+        "season_id": 39697,
+        "title": "11",
+        "long_title": "紧急任务——救回恩雅！",
+        "duration_ms": 1100000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -84,6 +116,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

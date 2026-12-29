@@ -134,12 +134,45 @@
         "group": "NC-Raws"
       },
       "episode": 5
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "东方少年 第5话 选择明天",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2022-02-02",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep460419",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1435000
+      },
+      "episode": 5,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 5,
+        "ep_id": 460419,
+        "cid": 499604319,
+        "bvid": "BV1tF411H7XE",
+        "season_id": 40116,
+        "title": "5",
+        "long_title": "选择明天",
+        "duration_ms": 1435000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "nyaa"
     ],

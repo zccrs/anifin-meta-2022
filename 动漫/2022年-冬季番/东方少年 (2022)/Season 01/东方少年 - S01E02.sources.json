@@ -137,12 +137,45 @@
         "group": "ToonsHub"
       },
       "episode": 2
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "东方少年 第2话 武士的荣耀",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2022-01-12",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep450003",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1435000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 450003,
+        "cid": 487861063,
+        "bvid": "BV1Eu41127Ld",
+        "season_id": 40116,
+        "title": "2",
+        "long_title": "武士的荣耀",
+        "duration_ms": 1435000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy",
       "nyaa"
     ],

@@ -77,6 +77,38 @@
         "group": "神楽坂 まひろ"
       },
       "episode": 14
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "无限世界 第14话 真实与虚幻的界定",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2023-03-03",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep693297",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1161000
+      },
+      "episode": 14,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 14,
+        "ep_id": 693297,
+        "cid": 1036324456,
+        "bvid": "BV1tg4y1E71x",
+        "season_id": 39664,
+        "title": "14",
+        "long_title": "真实与虚幻的界定",
+        "duration_ms": 1161000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -84,6 +116,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

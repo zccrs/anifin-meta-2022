@@ -115,12 +115,45 @@
         "group": "NC-Raws"
       },
       "episode": 8
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "东方少年 第8话 黑曜女神",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2022-02-23",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep467562",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1435000
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 467562,
+        "cid": 515282935,
+        "bvid": "BV1pY41157Fh",
+        "season_id": 40116,
+        "title": "8",
+        "long_title": "黑曜女神",
+        "duration_ms": 1435000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
   "provenance": {
     "source": "public-rss",
     "sites": [
+      "bilibili",
       "dmhy"
     ],
     "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",

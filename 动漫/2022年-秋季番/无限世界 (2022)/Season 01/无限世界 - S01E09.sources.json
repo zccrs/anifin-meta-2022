@@ -95,6 +95,38 @@
         "group": "GM-Team"
       },
       "episode": 9
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "无限世界 第9话 基因锁初级，解锁完成",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2023-01-13",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep693292",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1077240
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 693292,
+        "cid": 964599216,
+        "bvid": "BV1F84y1h7P1",
+        "season_id": 39664,
+        "title": "9",
+        "long_title": "基因锁初级，解锁完成",
+        "duration_ms": 1077240
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -102,6 +134,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

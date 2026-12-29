@@ -77,6 +77,38 @@
         "group": "神楽坂 まひろ"
       },
       "episode": 15
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "无限世界 第15话 楚大校的身份",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2023-03-10",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep693298",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1148080
+      },
+      "episode": 15,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 15,
+        "ep_id": 693298,
+        "cid": 1047473555,
+        "bvid": "BV1ao4y167jy",
+        "season_id": 39664,
+        "title": "15",
+        "long_title": "楚大校的身份",
+        "duration_ms": 1148080
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -84,6 +116,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

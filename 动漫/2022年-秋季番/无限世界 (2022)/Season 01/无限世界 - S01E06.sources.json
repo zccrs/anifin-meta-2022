@@ -95,6 +95,38 @@
         "group": "GM-Team"
       },
       "episode": 6
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "无限世界 第6话 爱人重生，新世界征途再启",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2022-12-23",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep693289",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1131000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 693289,
+        "cid": 933631925,
+        "bvid": "BV1224y1U7w8",
+        "season_id": 39664,
+        "title": "6",
+        "long_title": "爱人重生，新世界征途再启",
+        "duration_ms": 1131000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -102,6 +134,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

@@ -95,6 +95,38 @@
         "group": "GM-Team"
       },
       "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "无限世界 第1话 Yes or No？无限世界开启！",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2022-11-25",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep693284",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1209000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 693284,
+        "cid": 901269720,
+        "bvid": "BV1a44y1X7YN",
+        "season_id": 39664,
+        "title": "1",
+        "long_title": "Yes or No？无限世界开启！",
+        "duration_ms": 1209000
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -102,6 +134,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

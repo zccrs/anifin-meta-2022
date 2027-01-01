@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "c458dff293ea",
+  "title": "蜀山奇仙录",
+  "year": "2022",
+  "tmdb": "",
+  "path": "动漫/2022年-冬季番/蜀山奇仙录 (2022)",
+  "season": 1,
+  "episode": 6,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "蜀山奇仙录二第6集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1d5S2YXEAJ",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "蓝色妖姬宅暮",
+        "play": 524,
+        "duration_ms": 1488000
+      },
+      "episode": 6,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 6,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1d5S2YXEAJ",
+        "title": "蜀山奇仙录二第6集",
+        "long_title": "",
+        "duration_ms": 1488000,
+        "author": "蓝色妖姬宅暮",
+        "play": 524
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}
